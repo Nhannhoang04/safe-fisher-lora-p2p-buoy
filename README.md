@@ -1,6 +1,6 @@
 # SAFE FISHER – Maritime Rescue Positioning Buoy
 
-Graduation Thesis (2026, Team of 2) — *University of Technical Education – The University of Da Nang*, Vietnam.
+Graduation Thesis (2026, Team of 2) — *University of Technology and Education – The University of Da Nang*, Vietnam.
 
 **SAFE FISHER** is a local maritime rescue positioning buoy **prototype** for vessel groups (e.g., fishing boats or tour vessels operating off-grid without cellular/Internet coverage). Using **LoRa P2P Multi-hop (922 MHz)** over a partial mesh topology with controlled flooding, it sends early distress alerts before GNSS lock, forwards position updates across up to two relays, and provides end-to-end receipt confirmation (`ACK_MOTHER`) to the buoy.
 
@@ -151,4 +151,4 @@ safe-fisher-lora-p2p-buoy/
 
 ## Team
 
-- **Hoang Nguyen Trong Nhan** & Teammate — Electronics & Telecommunications Engineering, *University of Technical Education – The University of Da Nang* (2026).
+- **Hoang Nguyen Trong Nhan** & Teammate — Electronics & Telecommunications Engineering, *University of Technology and Education – The University of Da Nang* (2026).
