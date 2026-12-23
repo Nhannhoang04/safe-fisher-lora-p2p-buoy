@@ -92,4 +92,3 @@ Both team members shared hardware integration, firmware development and testing 
 ## License
 
 Add a license before distributing the code publicly. Select the license that matches the team's ownership and university requirements.
-docs: rewrite SAFE FISHER README
