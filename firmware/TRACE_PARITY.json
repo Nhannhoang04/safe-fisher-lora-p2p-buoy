@@ -1,0 +1,14 @@
+[
+  {
+    "trace_lines": 145,
+    "usb_blocked": false,
+    "sha256": "A4557B0332AF23B964C10E60722C75F7C8E6926BED38DB8D5E44B930C4F5124E",
+    "equal": true
+  },
+  {
+    "trace_lines": 145,
+    "usb_blocked": true,
+    "sha256": "A4557B0332AF23B964C10E60722C75F7C8E6926BED38DB8D5E44B930C4F5124E",
+    "equal": true
+  }
+]

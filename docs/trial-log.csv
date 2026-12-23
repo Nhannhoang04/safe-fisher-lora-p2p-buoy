@@ -1,0 +1,1 @@
+run_id,utc,firmware_revision,distance_m,buoy_antenna_height_m,mother_antenna_height_m,frequency_mhz,sf,bw_khz,cr,tx_dbm,active_relays,node,event,origin,session,message_id,attempt,hop,rssi_dbm,snr_db,notes
